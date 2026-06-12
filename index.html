@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecnologia no Campo - Agrinho 2026</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f9f4;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#2e7d32,#4caf50);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:3em;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2em;
+}
+
+nav{
+    background:#1b5e20;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    max-width:1000px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2{
+    color:#2e7d32;
+    margin-bottom:15px;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+    margin:15px 0;
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+#quiz{
+    text-align:center;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+.resposta{
+    margin-top:15px;
+    font-weight:bold;
+    color:#2e7d32;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌱 Tecnologia no Campo</h1>
+    <p>Inovações que transformam a agricultura e ajudam a produzir alimentos de forma sustentável.</p>
+</header>
+
+<nav>
+    <a href="#drones">Drones</a>
+    <a href="#sensores">Sensores</a>
+    <a href="#gps">GPS</a>
+    <a href="#ia">Inteligência Artificial</a>
+    <a href="#quiz">Quiz</a>
+</nav>
+
+<section>
+
+    <div class="card" id="drones">
+        <h2>🚁 Drones Agrícolas</h2>
+        <img src="https://images.unsplash.com/photo-1508615070457-7baeba4003ab?w=1000" alt="Drone agrícola">
+        <p>
+            Os drones ajudam os agricultores a monitorar plantações,
+            identificar pragas e acompanhar o crescimento das plantas.
+            Eles conseguem observar grandes áreas em pouco tempo.
+        </p>
+    </div>
+
+    <div class="card" id="sensores">
+        <h2>📡 Sensores de Solo</h2>
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=1000" alt="Plantação">
+        <p>
+            Sensores medem a umidade, temperatura e nutrientes do solo.
+            Isso ajuda a economizar água e melhorar a produtividade das lavouras.
+        </p>
+    </div>
+
+    <div class="card" id="gps">
+        <h2>🛰️ GPS em Máquinas Agrícolas</h2>
+        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1000" alt="Trator">
+        <p>
+            O GPS permite que tratores e colheitadeiras trabalhem com precisão,
+            evitando desperdícios e aumentando a eficiência da produção.
+        </p>
+    </div>
+
+    <div class="card" id="ia">
+        <h2>🤖 Inteligência Artificial no Campo</h2>
+        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1000" alt="Tecnologia">
+        <p>
+            A Inteligência Artificial analisa dados do clima, do solo e das plantações.
+            Com isso, é possível prever problemas e tomar decisões mais inteligentes.
+        </p>
+    </div>
+
+    <div class="card" id="quiz">
+        <h2>🎯 Quiz Agrinho</h2>
+        <p>Qual tecnologia é usada para monitorar plantações pelo ar?</p>
+
+        <button onclick="responder('errado')">GPS</button>
+        <button onclick="responder('certo')">Drone</button>
+        <button onclick="responder('errado')">Sensor de Solo</button>
+
+        <div class="resposta" id="resultado"></div>
+    </div>
+
+</section>
+
+<footer>
+    <p>Projeto Agrinho 2026 - Tecnologia no Campo 🌾</p>
+</footer>
+
+<script>
+function responder(opcao){
+    const resultado = document.getElementById("resultado");
+
+    if(opcao === "certo"){
+        resultado.innerHTML = "✅ Parabéns! O drone é usado para monitorar plantações pelo ar.";
+    }else{
+        resultado.innerHTML = "❌ Resposta incorreta. Tente novamente!";
+    }
+}
+</script>
+
+</body>
+</html>
